@@ -12,6 +12,12 @@ Skills, templates, and resources I use in my own work with AI and Notion, shared
 | `templates/` | Starting points for documents, projects, and Notion setups. |
 | `resources/` | Guides, checklists, prompts, and reference material. |
 
+## Skills
+
+| Skill | What it does |
+| --- | --- |
+| [youtube-video-summary](skills/youtube-video-summary/SKILL.md) | Summarises a YouTube video from its full transcript and writes a structured summary and checklist to a Notion page. |
+
 ## Using a skill
 
 Copy the skill folder into your agent's skills directory, for example `~/.claude/skills/<skill-name>/` for Claude Code. Read the `SKILL.md` first and adjust any paths or tool names to fit your setup.
