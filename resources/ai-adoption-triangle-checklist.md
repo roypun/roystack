@@ -1,6 +1,6 @@
 # Data、Workflow、AI 三角檢查清單
 
-這份工作表配合文章 [AI 導入前先做甚麼？用 Data、Workflow、AI 三角檢查第一步](https://roypun.com/ai-adoption-data-workflow/?utm_source=github&utm_medium=roy-toolkit) 使用。
+這份工作表配合文章 [AI 導入前先做甚麼？用 Data、Workflow、AI 三角檢查第一步](https://roypun.com/ai-adoption-data-workflow/?utm_source=github&utm_medium=roystack) 使用。
 
 想導入 AI 前，不用一次整理整間公司。挑一個每星期都會出現的流程，由下而上走一遍以下三層。
 
@@ -48,4 +48,4 @@
 
 ---
 
-> 原文與詳細範例：[roypun.com/ai-adoption-data-workflow](https://roypun.com/ai-adoption-data-workflow/?utm_source=github&utm_medium=roy-toolkit)
+> 原文與詳細範例：[roypun.com/ai-adoption-data-workflow](https://roypun.com/ai-adoption-data-workflow/?utm_source=github&utm_medium=roystack)

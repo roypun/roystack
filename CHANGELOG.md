@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to `roy-toolkit` are documented in this file.
+All notable changes to `roystack` are documented in this file.
 
 ## 2026-12-26
 

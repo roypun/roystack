@@ -1,6 +1,6 @@
 # AI 協作準備清單：10 個問題檢視團隊工作空間
 
-這份清單配合文章 [AI 協作準備好了嗎？用 10 個問題檢視團隊的工作空間](https://roypun.com/ai-collaboration-readiness-checklist/?utm_source=github&utm_medium=roy-toolkit) 使用。
+這份清單配合文章 [AI 協作準備好了嗎？用 10 個問題檢視團隊的工作空間](https://roypun.com/ai-collaboration-readiness-checklist/?utm_source=github&utm_medium=roystack) 使用。
 
 建議用法：拿一份近期要交接的實際工作（例如剛完成的客戶報價、活動籌備或月度報告），請接手的同事打開當時用過的文件，逐題填上「是」或「否」，並在每個「否」旁記下當時卡在哪一步。
 
@@ -53,4 +53,4 @@
 
 ---
 
-> 原文與詳細解說：[roypun.com/ai-collaboration-readiness-checklist](https://roypun.com/ai-collaboration-readiness-checklist/?utm_source=github&utm_medium=roy-toolkit)
+> 原文與詳細解說：[roypun.com/ai-collaboration-readiness-checklist](https://roypun.com/ai-collaboration-readiness-checklist/?utm_source=github&utm_medium=roystack)

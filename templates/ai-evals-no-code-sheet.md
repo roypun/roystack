@@ -1,6 +1,6 @@
 # 無程式 AI Evals 測試表範本
 
-這份範本配合文章 [AI Evals 是甚麼？不寫程式，也能分辨 AI 變好還是變差](https://roypun.com/what-are-ai-evals/?utm_source=github&utm_medium=roy-toolkit) 使用。
+這份範本配合文章 [AI Evals 是甚麼？不寫程式，也能分辨 AI 變好還是變差](https://roypun.com/what-are-ai-evals/?utm_source=github&utm_medium=roystack) 使用。
 
 直接複製到 Notion database 或 Google Sheets，就可以用同一批固定題目比較每次改 prompt、改 skill 或換 model 的真實表現，不用再靠感覺判斷。
 
@@ -58,4 +58,4 @@
 
 ---
 
-> 原文與三個真實業界案例：[roypun.com/what-are-ai-evals](https://roypun.com/what-are-ai-evals/?utm_source=github&utm_medium=roy-toolkit)
+> 原文與三個真實業界案例：[roypun.com/what-are-ai-evals](https://roypun.com/what-are-ai-evals/?utm_source=github&utm_medium=roystack)
