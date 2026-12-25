@@ -2,6 +2,15 @@
 
 All notable changes to `roystack` are documented in this file.
 
+## 2026-12-26 (v0.3)
+
+- Added `evals/checks.md` for `meeting-review-to-notion`, `evidence-weekly-review`, and `youtube-video-summary` (100% of Skills now include pass/fail evals).
+- Added `templates/personal-voice-profile-starter.md` (blank Personal Voice Profile template pairing with `hk-cantonese-unslop`).
+- Added `resources/notion-homepage-audit-checklist.md` (companion checklist for Notion Home, Default Page, and Custom Dashboard).
+- Added `assets/hk-cantonese-unslop-demo.png` visual Before/After comparison card to `README.md`.
+- Upgraded `README.md` with zero-terminal usage instructions, per-skill Chinese trigger examples, and single-skill CLI install (`--skill`).
+- Verified `npx skills add roypun/roystack --list` discovers all 6 skills cleanly; removed empty `.gitkeep` placeholders.
+
 ## 2026-12-26 (v0.2)
 
 - Added five new public AI Agent Skills with references, examples, and pass/fail evals:
