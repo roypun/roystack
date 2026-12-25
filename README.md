@@ -20,27 +20,40 @@ Download once to get practical skills for starting with Notion and AI, plus ever
 
 ---
 
-## 30 秒開始使用（兩種方法，不懂寫程式也能上手）
+## 應該存進 Notion，還是裝在本機？
 
-### 方法 A：支援 Agent Skills 的工具（一行指令安裝）
+GitHub 只是公開貨架。按你的日常工具，選一條最適合的路開始：
 
-適用於 Claude Code、Codex、Cursor、Antigravity 等支援 Agent Skills 的工具：
+### 路徑 1（推薦給大多數人）：存進你的 Notion，作為所有 AI 工具的唯一正本
+
+適合使用 Notion AI、同時用多個 AI 訂閱（Claude、ChatGPT、Gemini、Grok），或者不想開 Terminal 的人。
+
+1. 點開想要的 Skill 檔案（例如 [hk-cantonese-unslop/SKILL.md](skills/hk-cantonese-unslop/SKILL.md)），按右上角 **Copy raw file**。
+2. 貼進你自己 Notion 的 Skills 資料庫或獨立頁面。若該 Skill 附有 `references/`（例如粵語正字表與 AI 禁用詞表），順手貼成同一頁內的 toggle 或子頁。
+3. 以後無論在電腦還是手機，所有連接了 Notion 的 AI 工具都讀取你這一份正本。
+
+> 想先單次試用、暫時不存進 Notion，可以直接把以下一句貼給任何可讀網頁的 AI：
+> ```text
+> 請先讀取 https://raw.githubusercontent.com/roypun/roystack/main/skills/hk-cantonese-unslop/SKILL.md 的規則，然後按這套標準幫我修改以下草稿：
+> ```
+
+### 路徑 2（適合 Claude Code、Codex、Cursor、Antigravity 用家）：本機一行安裝先試玩
+
+適合主要在電腦使用 coding agent、想十秒裝好全套並立即自動觸發的人：
 
 ```bash
-# 安裝整套 6 個 Skills
+# 安裝整套 6 個 Skills 到本機
 npx skills add roypun/roystack
 
 # 只安裝其中一個（例如香港繁中與廣東話去 AI 味）
 npx skills add roypun/roystack --skill hk-cantonese-unslop
 ```
 
-### 方法 B：不想開 Terminal（直接貼給任何 AI 用）
+試用後如果打算跨工具、跨裝置長期共用，建議把整理好的版本移回 Notion 統一維護。
 
-如果你平時在網頁版 Claude、ChatGPT、Notion AI 或其他對話工具工作，直接複製以下一句貼給 AI（換成你想用的 Skill 連結）：
+### 單一正本提醒
 
-```text
-請先讀取 https://raw.githubusercontent.com/roypun/roystack/main/skills/hk-cantonese-unslop/SKILL.md 的規則，然後按這套標準幫我修改以下草稿：
-```
+拿走之後，請選擇 **Notion** 或 **本機** 其中一邊作為你的唯一正本，不要兩邊同時各自修改，免得之後出現兩個版本互相矛盾。
 
 `templates/` 和 `resources/` 內全部都是純 Markdown 檔案。點開檔案，按右上角 **Copy raw file**，直接貼進 Notion 頁面或 Google Sheets 即可使用。
 

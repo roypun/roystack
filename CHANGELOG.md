@@ -2,6 +2,10 @@
 
 All notable changes to `roystack` are documented in this file.
 
+## 2026-12-26 (v0.3.1)
+
+- Reframed `README.md` onboarding to align with Roy's Notion-first Context Layer methodology: saving to Notion as the single source of truth is now Path 1, local `npx skills add` is Path 2 for coding-agent users, plus an explicit single-source-of-truth warning against editing both copies.
+
 ## 2026-12-26 (v0.3)
 
 - Added `evals/checks.md` for `meeting-review-to-notion`, `evidence-weekly-review`, and `youtube-video-summary` (100% of Skills now include pass/fail evals).
