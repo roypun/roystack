@@ -2,7 +2,21 @@
 
 All notable changes to `roystack` are documented in this file.
 
-## 2026-12-26
+## 2026-12-26 (v0.2)
+
+- Added five new public AI Agent Skills with references, examples, and pass/fail evals:
+  - `skills/hk-cantonese-unslop/` (Hong Kong Traditional Chinese and Cantonese AI decontamination and orthography)
+  - `skills/notion-workspace-architect/` (FLOW Notion workspace design and audit)
+  - `skills/skill-auditor/` (AI skill slimming and six-month durability review)
+  - `skills/meeting-review-to-notion/` (post-meeting Notion tidying and action extraction without duplicate summaries)
+  - `skills/evidence-weekly-review/` (read-only evidence-based morning brief and weekly review)
+- Added three companion resources linked to `roypun.com` guides:
+  - `resources/notion-workflow-mapping-sheet.md`
+  - `resources/notion-structure-decision-tree.md`
+  - `resources/multi-agent-notion-context-checklist.md`
+- Renamed repository from `roy-toolkit` to `roystack` under `github.com/roypun`.
+
+## 2026-12-26 (v0.1)
 
 - Added `resources/ai-adoption-triangle-checklist.md` companion worksheet for the Data, Workflow, AI adoption framework.
 - Added `resources/ai-collaboration-readiness-checklist.md` companion 10-question checklist for team workspaces.
