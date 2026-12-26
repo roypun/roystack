@@ -2,6 +2,11 @@
 
 All notable changes to `roystack` are documented in this file.
 
+## 2026-12-26 (v0.4)
+
+- Refocused `roystack` tightly around the four-stage Notion × AI operating loop (Design -> Capture -> Review -> Evolve) with 5 cohesive Skills, 1 no-code AI Evals template, and 6 checklists.
+- Split writing-focused `hk-cantonese-unslop` and `personal-voice-profile-starter.md` into their own dedicated standalone repository (`roypun/hk-cantonese-unslop`).
+
 ## 2026-12-26 (v0.3.1)
 
 - Reframed `README.md` onboarding to align with Roy's Notion-first Context Layer methodology: saving to Notion as the single source of truth is now Path 1, local `npx skills add` is Path 2 for coding-agent users, plus an explicit single-source-of-truth warning against editing both copies.

@@ -4,19 +4,11 @@
 
 # roystack
 
-裝完即可上手的 **Notion × AI 起步包＋日常 AI 實用 Skills**。由香港認證 Notion 顧問 **Roy Pun** 從真實日常工作提煉及去敏，幫你用同一套工具，一邊把 AI 穩陣接進 Notion，一邊令你手上的基礎 AI 工具真正幫到日常寫作、整理與決策。
+不懂寫程式也能穩陣運作的 **Notion × AI 四步工作循環（Design -> Capture -> Review -> Evolve）**。由香港認證 Notion 顧問 **Roy Pun** 從真實日常工作提煉及去敏，收錄 5 個互相銜接的 Notion × AI Skills、1 份無程式 AI Evals 測試表與 6 份檢查清單。
 
-Download once to get practical skills for starting with Notion and AI, plus everyday skills that make your general AI tools more reliable in real daily work.
+A focused Notion and AI operating pack built around a four-stage loop (Design, Capture, Review, Evolve), with pass/fail evals and companion checklists for real daily work.
 
 > 相關教學文章與系統設計分享：[roypun.com](https://roypun.com/?utm_source=github&utm_medium=roystack) · 追蹤更新：[@notionwithroy](https://www.threads.com/@notionwithroy)
-
----
-
-## 效果示例：`hk-cantonese-unslop`
-
-<p align="center">
-  <img src="assets/hk-cantonese-unslop-demo.png" alt="hk-cantonese-unslop Before and After Demo" width="100%">
-</p>
 
 ---
 
@@ -28,13 +20,13 @@ GitHub 只是公開貨架。按你的日常工具，選一條最適合的路開�
 
 適合使用 Notion AI、同時用多個 AI 訂閱（Claude、ChatGPT、Gemini、Grok），或者不想開 Terminal 的人。
 
-1. 點開想要的 Skill 檔案（例如 [hk-cantonese-unslop/SKILL.md](skills/hk-cantonese-unslop/SKILL.md)），按右上角 **Copy raw file**。
-2. 貼進你自己 Notion 的 Skills 資料庫或獨立頁面。若該 Skill 附有 `references/`（例如粵語正字表與 AI 禁用詞表），順手貼成同一頁內的 toggle 或子頁。
+1. 點開想要的 Skill 檔案（例如 [notion-workspace-architect/SKILL.md](skills/notion-workspace-architect/SKILL.md)），按右上角 **Copy raw file**。
+2. 貼進你自己 Notion 的 Skills 資料庫或獨立頁面。
 3. 以後無論在電腦還是手機，所有連接了 Notion 的 AI 工具都讀取你這一份正本。
 
 > 想先單次試用、暫時不存進 Notion，可以直接把以下一句貼給任何可讀網頁的 AI：
 > ```text
-> 請先讀取 https://raw.githubusercontent.com/roypun/roystack/main/skills/hk-cantonese-unslop/SKILL.md 的規則，然後按這套標準幫我修改以下草稿：
+> 請先讀取 https://raw.githubusercontent.com/roypun/roystack/main/skills/notion-workspace-architect/SKILL.md 的規則，然後用唯讀模式幫我檢視這個 Notion workspace：
 > ```
 
 ### 路徑 2（適合 Claude Code、Codex、Cursor、Antigravity 用家）：本機一行安裝先試玩
@@ -42,11 +34,11 @@ GitHub 只是公開貨架。按你的日常工具，選一條最適合的路開�
 適合主要在電腦使用 coding agent、想十秒裝好全套並立即自動觸發的人：
 
 ```bash
-# 安裝整套 6 個 Skills 到本機
+# 安裝整套 5 個 Notion × AI Skills 到本機
 npx skills add roypun/roystack
 
-# 只安裝其中一個（例如香港繁中與廣東話去 AI 味）
-npx skills add roypun/roystack --skill hk-cantonese-unslop
+# 只安裝其中一個
+npx skills add roypun/roystack --skill notion-workspace-architect
 ```
 
 試用後如果打算跨工具、跨裝置長期共用，建議把整理好的版本移回 Notion 統一維護。
@@ -59,32 +51,29 @@ npx skills add roypun/roystack --skill hk-cantonese-unslop
 
 ---
 
-## 收錄內容
+## Notion × AI 四步工作循環
 
-### 1. Notion × AI 核心 Skills（開始用 AI 幫你整理 Notion）
+這套 5 個 Skills 各自負責一條工作流的不同環節，全數附設 Pass/Fail Evals：
 
-| 名稱 | 用途 | 裝好後直接點講（觸發示例） | 示範與 Evals |
-| :--- | :--- | :--- | :--- |
-| [notion-workspace-architect](skills/notion-workspace-architect/SKILL.md) | 用 FLOW 方法設計或審查 Notion 頁面、Database、Linked View 與 Dashboard；先查 schema，預設唯讀。 | 「用 `notion-workspace-architect` 幫我檢視呢個 Notion workspace，先唯讀出建議」 | [審查示範](skills/notion-workspace-architect/examples/sample-review.md) · [Evals](skills/notion-workspace-architect/evals/checks.md) |
-| [meeting-review-to-notion](skills/meeting-review-to-notion/SKILL.md) | 整理已完成的 Notion 會議紀錄，修正標題、補齊關聯並抽出已確認行動，不重複寫第二份摘要。 | 「用 `meeting-review-to-notion` 檢視我最近一次會議紀錄，先列提案」 | [提案示範](skills/meeting-review-to-notion/examples/sample-meeting.md) · [Evals](skills/meeting-review-to-notion/evals/checks.md) |
-| [evidence-weekly-review](skills/evidence-weekly-review/SKILL.md) | 依據 Notion 真實紀錄與日曆產出每日晨間簡報或每週復盤；嚴格唯讀、分開 Do Date 與 Due Date。 | 「用 `evidence-weekly-review` 幫我做今星期證據式復盤，先唔好改資料」 | [復盤示範](skills/evidence-weekly-review/examples/sample-review.md) · [Evals](skills/evidence-weekly-review/evals/checks.md) |
-| [youtube-video-summary](skills/youtube-video-summary/SKILL.md) | 讀取完整 YouTube 逐字稿，檢查有否截斷後，將結構化摘要與行動清單寫回指定 Notion 頁面。 | 「用 `youtube-video-summary` 幫我整理呢頁嘅 YouTube 影片摘要」 | [示範輸出](skills/youtube-video-summary/examples/sample-output.md) · [Evals](skills/youtube-video-summary/evals/checks.md) |
+| 階段 | Skill | 用途 | 裝好後直接點講（觸發示例） | 示範與 Evals |
+| :--- | :--- | :--- | :--- | :--- |
+| **1. Design**<br>搭系統 | [notion-workspace-architect](skills/notion-workspace-architect/SKILL.md) | 用 FLOW 方法設計或審查 Notion 頁面、Database、Linked View 與 Dashboard；先查 schema，預設唯讀。 | 「用 `notion-workspace-architect` 幫我檢視呢個 Notion workspace，先唯讀出建議」 | [審查示範](skills/notion-workspace-architect/examples/sample-review.md) · [Evals](skills/notion-workspace-architect/evals/checks.md) |
+| **2. Capture**<br>收輸入 | [youtube-video-summary](skills/youtube-video-summary/SKILL.md) | 讀取完整 YouTube 逐字稿，檢查有否截斷後，將結構化摘要與行動清單寫回指定 Notion 頁面。 | 「用 `youtube-video-summary` 幫我整理呢頁嘅 YouTube 影片摘要」 | [示範輸出](skills/youtube-video-summary/examples/sample-output.md) · [Evals](skills/youtube-video-summary/evals/checks.md) |
+| **2. Capture**<br>收會議 | [meeting-review-to-notion](skills/meeting-review-to-notion/SKILL.md) | 整理已完成的 Notion 會議紀錄，修正標題、補齊關聯並抽出已確認行動，不重複寫第二份摘要。 | 「用 `meeting-review-to-notion` 檢視我最近一次會議紀錄，先列提案」 | [提案示範](skills/meeting-review-to-notion/examples/sample-meeting.md) · [Evals](skills/meeting-review-to-notion/evals/checks.md) |
+| **3. Review**<br>看證據 | [evidence-weekly-review](skills/evidence-weekly-review/SKILL.md) | 依據 Notion 真實紀錄與日曆產出每日晨間簡報或每週復盤；嚴格唯讀、分開 Do Date 與 Due Date。 | 「用 `evidence-weekly-review` 幫我做今星期證據式復盤，先唔好改資料」 | [復盤示範](skills/evidence-weekly-review/examples/sample-review.md) · [Evals](skills/evidence-weekly-review/evals/checks.md) |
+| **4. Evolve**<br>練規則 | [skill-auditor](skills/skill-auditor/SKILL.md) | 檢視並瘦身 AI Agent Skills，以六個月耐用測試篩選規則，先刪重複內容再補結構檢查。 | 「用 `skill-auditor` 幫我體檢呢份 SKILL.md，邊啲可以刪走？」 | [Evals](skills/skill-auditor/evals/checks.md) |
 
-### 2. 日常 AI 實用 Skills（不限 Notion，令你手上的 AI 真正幫到手）
+---
 
-| 名稱 | 用途 | 裝好後直接點講（觸發示例） | 示範與 Evals |
-| :--- | :--- | :--- | :--- |
-| [hk-cantonese-unslop](skills/hk-cantonese-unslop/SKILL.md) | 針對香港書面繁體中文與廣東話口語去 AI 味、修正常見粵語錯別字與標點，保留原引文與事實。 | 「幫我用 `hk-cantonese-unslop` 執順呢篇廣東話草稿，去 AI 味」 | [前後對照](skills/hk-cantonese-unslop/examples/before-after.md) · [Evals](skills/hk-cantonese-unslop/evals/checks.md) |
-| [skill-auditor](skills/skill-auditor/SKILL.md) | 檢視並瘦身 AI Agent Skills，以六個月耐用測試篩選規則，先刪重複內容再補結構檢查。 | 「用 `skill-auditor` 幫我體檢呢份 SKILL.md，邊啲可以刪走？」 | [Evals](skills/skill-auditor/evals/checks.md) |
+## 配套測試範本與檢查清單
 
-### 範本（`templates/`）
+### 測試範本（`templates/`）
 
-| 名稱 | 用途 | 建議搭配 |
+| 名稱 | 用途 | 對應文章 |
 | :--- | :--- | :--- |
-| [ai-evals-no-code-sheet](templates/ai-evals-no-code-sheet.md) | 不寫程式也能建立的 AI Evals 測試表、Pass/Fail 規則寫法與改動前後記錄表。 | [AI Evals 是甚麼？](https://roypun.com/what-are-ai-evals/?utm_source=github&utm_medium=roystack) |
-| [personal-voice-profile-starter](templates/personal-voice-profile-starter.md) | 空白個人寫作風格說明書範本（立場、不同平台語域、常用詞與禁用清單）。 | [hk-cantonese-unslop](skills/hk-cantonese-unslop/SKILL.md) |
+| [ai-evals-no-code-sheet](templates/ai-evals-no-code-sheet.md) | 不寫程式也能建立的 AI Evals 測試表、Pass/Fail 規則寫法與改動前後記錄表（搭配階段 4 Evolve 使用）。 | [AI Evals 是甚麼？](https://roypun.com/what-are-ai-evals/?utm_source=github&utm_medium=roystack) |
 
-### 檢查清單與資源（`resources/`）
+### 導入與系統檢查清單（`resources/`）
 
 | 名稱 | 用途 | 對應文章 |
 | :--- | :--- | :--- |
@@ -99,9 +88,8 @@ npx skills add roypun/roystack --skill hk-cantonese-unslop
 
 ## 相關獨立專案
 
-當一個主題夠完整、適合獨立安裝和持續更新，我會把它拆成獨立公開倉庫：
-
 - [notion-soul-starter](https://github.com/roypun/notion-soul-starter)：放在 Notion 的一頁 AI 工作說明書（Soul）中英範本與檢視 Skill。
+- [hk-cantonese-unslop](https://github.com/roypun/hk-cantonese-unslop)：香港書面繁體中文與廣東話口語去 AI 味 Skill、CanCLID 粵語正字表與個人風格範本（不限 Notion 使用）。
 
 ---
 
