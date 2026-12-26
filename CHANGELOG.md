@@ -2,6 +2,15 @@
 
 All notable changes to `roystack` are documented in this file.
 
+## 2026-12-26 (v1.0)
+
+- Added three core daily-used Notion × AI Skills with examples and pass/fail evals:
+  - `skills/create-task-in-notion/` (native template task creation, deduplication, Do Date vs Due Date separation, view visibility verification)
+  - `skills/capture-and-digest-notes/` (source-summarising note capture, Inbox triage, and 90-day note resurfacing without auto-clearing)
+  - `skills/source-backed-research/` (primary-source decision research with fact/interpretation/uncertainty separation and optional Notion save)
+- Added `PRINCIPLES.md` documenting the real operating principles behind `roystack` (crediting Lauren Tan's `pstack` for the five principles adopted into Roy's Soul).
+- Updated `README.md` with the complete 8-skill Notion × AI operating loop.
+
 ## 2026-12-26 (v0.4)
 
 - Refocused `roystack` tightly around the four-stage Notion × AI operating loop (Design -> Capture -> Review -> Evolve) with 5 cohesive Skills, 1 no-code AI Evals template, and 6 checklists.
